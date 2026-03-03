@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hi there 👋 I'm Tshiamo Turner
+🎓 BSc Applied Mathematics and Computer Science student
 
-<!--
-**tshiamo-turner/tshiamo-turner** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Aspiring Software Developer
 
-Here are some ideas to get you started:
+📧 tshiamoturner@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+I am a motivated and detail orientated computer science student with a strong foundation in programming and analytical problem solvong. I am currently building practical projects in C++ and Python to strengthen my software development skills.
+I am actively seeking internship and entry-level opportunities where I can contribute, grow andgain real world experience.
+
+## Programming languages
+-Python
+
+-C++
